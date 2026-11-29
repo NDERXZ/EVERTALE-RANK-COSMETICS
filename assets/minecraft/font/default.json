@@ -937,6 +937,15 @@
       ]
     },
     {
+      "type": "bitmap",
+      "file": "minecraft:ranks/quince.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue815"
+      ]
+    },
+    {
       "file": "custom_esc:top_logo.png",
       "chars": [
         "\ue038"

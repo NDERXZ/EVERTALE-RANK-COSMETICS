@@ -212,7 +212,14 @@ The table below showcases all active server rank badges, their visual in-game te
 <td align="center"><b>Envy</b></td>
 <td align="center"><code></code></td>
 <td align="center"><code>\uE814</code></td>
-<td>Special Envy Rank (Latest)</td>
+<td>Special Envy Rank</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/minecraft/textures/ranks/quince.png" width="130" style="image-rendering: pixelated;" alt="Quince" /></td>
+<td align="center"><b>Quince</b></td>
+<td align="center"><code></code></td>
+<td align="center"><code>\uE815</code></td>
+<td>Special Quince Rank (Latest)</td>
 </tr>
   </tbody>
 </table>
