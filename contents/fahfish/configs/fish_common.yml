@@ -2,499 +2,499 @@ info:
   namespace: "fahfish"
 items:
   anggurfish:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Anggurfish'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Anggurfish'
     permission: "fahfish.fish.anggurfish"
     resource:
       material: "COD"
       model_path: "fahfish:item/anggurfish"
   bintang_laut_biru:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Biru'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Biru'
     permission: "fahfish.fish.bintang_laut_biru"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_biru"
   bintang_laut_coklat:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Coklat'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Coklat'
     permission: "fahfish.fish.bintang_laut_coklat"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_coklat"
   bintang_laut_gold:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Gold'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Gold'
     permission: "fahfish.fish.bintang_laut_gold"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_gold"
   bintang_laut_ijo:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Ijo'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Ijo'
     permission: "fahfish.fish.bintang_laut_ijo"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_ijo"
   bintang_laut_kuning:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Kuning'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Kuning'
     permission: "fahfish.fish.bintang_laut_kuning"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_kuning"
   bintang_laut_pink:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Bintang Laut Pink'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Bintang Laut Pink'
     permission: "fahfish.fish.bintang_laut_pink"
     resource:
       material: "COD"
       model_path: "fahfish:item/bintang_laut_pink"
   ih_kan:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ih Kan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ih Kan'
     permission: "fahfish.fish.ih_kan"
     resource:
       material: "COD"
       model_path: "fahfish:item/ih_kan"
   ikan_cana:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Cana'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Cana'
     permission: "fahfish.fish.ikan_cana"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_cana"
   ikan_cupang:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Cupang'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Cupang'
     permission: "fahfish.fish.ikan_cupang"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_cupang"
   ikan_goryeng:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Goryeng'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Goryeng'
     permission: "fahfish.fish.ikan_goryeng"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_goryeng"
   ikan_goryeng_beneran:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Goryeng Beneran'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Goryeng Beneran'
     permission: "fahfish.fish.ikan_goryeng_beneran"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_goryeng_beneran"
   ikan_ikanan:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Ikanan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Ikanan'
     permission: "fahfish.fish.ikan_ikanan"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_ikanan"
   ikan_kecik:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Kecik'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Kecik'
     permission: "fahfish.fish.ikan_kecik"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_kecik"
   ikan_kinyis:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Kinyis'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Kinyis'
     permission: "fahfish.fish.ikan_kinyis"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_kinyis"
   ikan_klontong:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Klontong'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Klontong'
     permission: "fahfish.fish.ikan_klontong"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_klontong"
   ikan_melon:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Melon'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Melon'
     permission: "fahfish.fish.ikan_melon"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_melon"
   ikan_nemo_cyberpunk:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Nemo Cyberpunk'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Nemo Cyberpunk'
     permission: "fahfish.fish.ikan_nemo_cyberpunk"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_nemo_cyberpunk"
   ikan_ochobot:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Ochobot'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Ochobot'
     permission: "fahfish.fish.ikan_ochobot"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_ochobot"
   ikan_ombak_awas_ombak:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Ombak Awas Ombak'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Ombak Awas Ombak'
     permission: "fahfish.fish.ikan_ombak_awas_ombak"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_ombak_awas_ombak"
   ikan_teladan:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Teladan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Teladan'
     permission: "fahfish.fish.ikan_teladan"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_teladan"
   ikan_teri:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Teri'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Teri'
     permission: "fahfish.fish.ikan_teri"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_teri"
   ikan_toy_story:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan Toy Story'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan Toy Story'
     permission: "fahfish.fish.ikan_toy_story"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_toy_story"
   ikan_ya_ikan:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Ikan ya Ikan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Ikan ya Ikan'
     permission: "fahfish.fish.ikan_ya_ikan"
     resource:
       material: "COD"
       model_path: "fahfish:item/ikan_ya_ikan"
   indigo:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Indigo'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Indigo'
     permission: "fahfish.fish.indigo"
     resource:
       material: "COD"
       model_path: "fahfish:item/indigo"
   kerang_kering:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kerang Kering'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kerang Kering'
     permission: "fahfish.fish.kerang_kering"
     resource:
       material: "COD"
       model_path: "fahfish:item/kerang_kering"
   koi_elite:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi Elite'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi Elite'
     permission: "fahfish.fish.koi_elite"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_elite"
   koi_goreng:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi Goreng'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi Goreng'
     permission: "fahfish.fish.koi_goreng"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_goreng"
   koi_iok:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi ioK'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi ioK'
     permission: "fahfish.fish.koi_iok"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_iok"
   koi_jamal:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi Jamal'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi Jamal'
     permission: "fahfish.fish.koi_jamal"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_jamal"
   koi_so:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi So'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi So'
     permission: "fahfish.fish.koi_so"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_so"
   koi_sugianto:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi Sugianto'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi Sugianto'
     permission: "fahfish.fish.koi_sugianto"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_sugianto"
   koi_tem:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Koi Tem'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Koi Tem'
     permission: "fahfish.fish.koi_tem"
     resource:
       material: "COD"
       model_path: "fahfish:item/koi_tem"
   kuda_laut:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Laut'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Laut'
     permission: "fahfish.fish.kuda_laut"
     resource:
       material: "COD"
       model_path: "fahfish:item/kuda_laut"
   kuda_laut_goldenbrown:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Laut Goldenbrown'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Laut Goldenbrown'
     permission: "fahfish.fish.kuda_laut_goldenbrown"
     resource:
       material: "COD"
       model_path: "fahfish:item/kuda_laut_goldenbrown"
   kuda_laut_gosong:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Laut Gosong'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Laut Gosong'
     permission: "fahfish.fish.kuda_laut_gosong"
     resource:
       material: "COD"
       model_path: "fahfish:item/kuda_laut_gosong"
   kuda_laut_ijo_neon:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Laut Ijo Neon'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Laut Ijo Neon'
     permission: "fahfish.fish.kuda_laut_ijo_neon"
     resource:
       material: "COD"
       model_path: "fahfish:item/kuda_laut_ijo_neon"
   kuda_laut_ijo_patrick:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Laut Ijo Patrick'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Laut Ijo Patrick'
     permission: "fahfish.fish.kuda_laut_ijo_patrick"
     resource:
       material: "COD"
       model_path: "fahfish:item/kuda_laut_ijo_patrick"
   lele_jawa_barat:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Lele Jawa Barat'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Lele Jawa Barat'
     permission: "fahfish.fish.lele_jawa_barat"
     resource:
       material: "COD"
       model_path: "fahfish:item/lele_jawa_barat"
   mama_belut:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mama Belut'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mama Belut'
     permission: "fahfish.fish.mama_belut"
     resource:
       material: "COD"
       model_path: "fahfish:item/mama_belut"
   papa_belut:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Papa Belut'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Papa Belut'
     permission: "fahfish.fish.papa_belut"
     resource:
       material: "COD"
       model_path: "fahfish:item/papa_belut"
   pesyel_leyley:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Pesyel LeyLey'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Pesyel LeyLey'
     permission: "fahfish.fish.pesyel_leyley"
     resource:
       material: "COD"
       model_path: "fahfish:item/pesyel_leyley"
   sapu_sapu_ciliwung:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Sapu - sapu Ciliwung'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Sapu - sapu Ciliwung'
     permission: "fahfish.fish.sapu_sapu_ciliwung"
     resource:
       material: "COD"
       model_path: "fahfish:item/sapu_sapu_ciliwung"
   teri:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Teri'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Teri'
     permission: "fahfish.fish.teri"
     resource:
       material: "COD"
       model_path: "fahfish:item/teri"
   fahfish_arowana_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Arwana Hoki'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Arwana Hoki'
     permission: "fahfish.fish.fahfish_arowana_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_arowana_v1"
   fahfish_arowana_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Arwana Sultan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Arwana Sultan'
     permission: "fahfish.fish.fahfish_arowana_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_arowana_v2"
   fahfish_arowana_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Arwana Cuan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Arwana Cuan'
     permission: "fahfish.fish.fahfish_arowana_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_arowana_v3"
   fahfish_arowana_v4:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Arwana Juragan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Arwana Juragan'
     permission: "fahfish.fish.fahfish_arowana_v4"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_arowana_v4"
   fahfish_catfish_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Lele Kremes'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Lele Kremes'
     permission: "fahfish.fish.fahfish_catfish_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_catfish_v1"
   fahfish_catfish_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Lele Penyet'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Lele Penyet'
     permission: "fahfish.fish.fahfish_catfish_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_catfish_v2"
   fahfish_catfish_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Lele Begadang'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Lele Begadang'
     permission: "fahfish.fish.fahfish_catfish_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_catfish_v3"
   fahfish_eel_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Belut Sawah'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Belut Sawah'
     permission: "fahfish.fish.fahfish_eel_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_eel_v1"
   fahfish_eel_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Belut Licin'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Belut Licin'
     permission: "fahfish.fish.fahfish_eel_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_eel_v2"
   fahfish_goldfish_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Gondrong'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Gondrong'
     permission: "fahfish.fish.fahfish_goldfish_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v1"
   fahfish_goldfish_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Ojol'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Ojol'
     permission: "fahfish.fish.fahfish_goldfish_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v2"
   fahfish_goldfish_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Kasir'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Kasir'
     permission: "fahfish.fish.fahfish_goldfish_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v3"
   fahfish_goldfish_v4:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Barista'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Barista'
     permission: "fahfish.fish.fahfish_goldfish_v4"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v4"
   fahfish_goldfish_v5:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Satpam'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Satpam'
     permission: "fahfish.fish.fahfish_goldfish_v5"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v5"
   fahfish_goldfish_v6:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Parkir'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Parkir'
     permission: "fahfish.fish.fahfish_goldfish_v6"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v6"
   fahfish_goldfish_v7:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Galon'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Galon'
     permission: "fahfish.fish.fahfish_goldfish_v7"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v7"
   fahfish_goldfish_v8:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Mas Bakso'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Mas Bakso'
     permission: "fahfish.fish.fahfish_goldfish_v8"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_goldfish_v8"
   fahfish_mudskipper:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Glodok Lompat'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Glodok Lompat'
     permission: "fahfish.fish.fahfish_mudskipper"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_mudskipper"
   fahfish_piranha_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Piranha Ompong'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Piranha Ompong'
     permission: "fahfish.fish.fahfish_piranha_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_piranha_v1"
   fahfish_piranha_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Piranha Bawel'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Piranha Bawel'
     permission: "fahfish.fish.fahfish_piranha_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_piranha_v2"
   fahfish_piranha_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Piranha Galak'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Piranha Galak'
     permission: "fahfish.fish.fahfish_piranha_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_piranha_v3"
   fahfish_piranha_v4:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Piranha Kelaparan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Piranha Kelaparan'
     permission: "fahfish.fish.fahfish_piranha_v4"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_piranha_v4"
   fahfish_seahorse_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Lumping'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Lumping'
     permission: "fahfish.fish.fahfish_seahorse_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v1"
   fahfish_seahorse_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Delman'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Delman'
     permission: "fahfish.fish.fahfish_seahorse_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v2"
   fahfish_seahorse_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Poni'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Poni'
     permission: "fahfish.fish.fahfish_seahorse_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v3"
   fahfish_seahorse_v4:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Balap'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Balap'
     permission: "fahfish.fish.fahfish_seahorse_v4"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v4"
   fahfish_seahorse_v5:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Troya'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Troya'
     permission: "fahfish.fish.fahfish_seahorse_v5"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v5"
   fahfish_seahorse_v6:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Nil'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Nil'
     permission: "fahfish.fish.fahfish_seahorse_v6"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v6"
   fahfish_seahorse_v7:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Goyang'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Goyang'
     permission: "fahfish.fish.fahfish_seahorse_v7"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v7"
   fahfish_seahorse_v8:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Sumbawa'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Sumbawa'
     permission: "fahfish.fish.fahfish_seahorse_v8"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v8"
   fahfish_seahorse_v9:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kuda Kencana'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kuda Kencana'
     permission: "fahfish.fish.fahfish_seahorse_v9"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_seahorse_v9"
   fahfish_siamese_fighting_fish_v1:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Cupang Preman'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Cupang Preman'
     permission: "fahfish.fish.fahfish_siamese_fighting_fish_v1"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_siamese_fighting_fish_v1"
   fahfish_siamese_fighting_fish_v2:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Cupang Tawuran'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Cupang Tawuran'
     permission: "fahfish.fish.fahfish_siamese_fighting_fish_v2"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_siamese_fighting_fish_v2"
   fahfish_siamese_fighting_fish_v3:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Cupang Jagoan'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Cupang Jagoan'
     permission: "fahfish.fish.fahfish_siamese_fighting_fish_v3"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_siamese_fighting_fish_v3"
   fahfish_siamese_fighting_fish_v4:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Cupang Sangar'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Cupang Sangar'
     permission: "fahfish.fish.fahfish_siamese_fighting_fish_v4"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_siamese_fighting_fish_v4"
   fahfish_siamese_fighting_fish_v5:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Cupang Ngamuk'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Cupang Ngamuk'
     permission: "fahfish.fish.fahfish_siamese_fighting_fish_v5"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_siamese_fighting_fish_v5"
   fahfish_snapper:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Kakap Kalap'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Kakap Kalap'
     permission: "fahfish.fish.fahfish_snapper"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_snapper"
   fahfish_tuna:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Tuna Rungkad'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Tuna Rungkad'
     permission: "fahfish.fish.fahfish_tuna"
     resource:
       material: "COD"
       model_path: "fahfish:item/fahfish_tuna"
   fahfish_turbot:
-    display_name: '<#FFFF55>[ʀᴀʀᴇ] Turbo Ngebut'
+    display_name: '<b><gradient:#FFC400:#FFFFFF>[ʀᴀʀᴇ]</gradient></b> <#FFC400>Turbo Ngebut'
     permission: "fahfish.fish.fahfish_turbot"
     resource:
       material: "COD"

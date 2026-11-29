@@ -2,79 +2,79 @@ info:
   namespace: "fahfish"
 items:
   gary:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Gary'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Gary'
     permission: "fahfish.fish.gary"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/gary"
   ikan_cyborg:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Cyborg'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Cyborg'
     permission: "fahfish.fish.ikan_cyborg"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_cyborg"
   ikan_eggchan:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Eggchan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Eggchan'
     permission: "fahfish.fish.ikan_eggchan"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_eggchan"
   ikan_kriuk_rawr:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Kriuk Rawr'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Kriuk Rawr'
     permission: "fahfish.fish.ikan_kriuk_rawr"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_kriuk_rawr"
   ikan_meong_oyen:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Meong Oyen'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Meong Oyen'
     permission: "fahfish.fish.ikan_meong_oyen"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_meong_oyen"
   ikan_skena:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Skena'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Skena'
     permission: "fahfish.fish.ikan_skena"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_skena"
   ikan_tuna_mayo:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Tuna Mayo'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Tuna Mayo'
     permission: "fahfish.fish.ikan_tuna_mayo"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/ikan_tuna_mayo"
   iwak_tempe:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Iwak Tempe'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Iwak Tempe'
     permission: "fahfish.fish.iwak_tempe"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/iwak_tempe"
   kerang_cireng_megalodon:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Kerang Cireng Megalodon'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Kerang Cireng Megalodon'
     permission: "fahfish.fish.kerang_cireng_megalodon"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/kerang_cireng_megalodon"
   king_salmon:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Salmon Juragan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Salmon Juragan'
     permission: "fahfish.fish.king_salmon"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/king_salmon"
   mujaer:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Mujaer'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Mujaer'
     permission: "fahfish.fish.mujaer"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/mujaer"
   phantomfish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Jurig'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Jurig'
     permission: "fahfish.fish.phantomfish"
     resource:
       material: "TROPICAL_FISH"
       model_path: "fahfish:item/phantomfish"
   slekbewfish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Slekbewfish'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Slekbewfish'
     permission: "fahfish.fish.slekbewfish"
     resource:
       material: "TROPICAL_FISH"

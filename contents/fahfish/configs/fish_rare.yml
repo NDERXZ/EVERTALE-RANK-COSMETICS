@@ -2,307 +2,307 @@ info:
   namespace: "fahfish"
 items:
   amarah_suharto_kw:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Amarah Suharto KW'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Amarah Suharto KW'
     permission: "fahfish.fish.amarah_suharto_kw"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/amarah_suharto_kw"
   blob_fish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Blob Galau'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Blob Galau'
     permission: "fahfish.fish.blob_fish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/blob_fish"
   buluk_babik:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Buluk Babik'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Buluk Babik'
     permission: "fahfish.fish.buluk_babik"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/buluk_babik"
   ikan_api_streak:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Api Streak'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Api Streak'
     permission: "fahfish.fish.ikan_api_streak"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_api_streak"
   ikan_asli_evertale:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Asli Evertale'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Asli Evertale'
     permission: "fahfish.fish.ikan_asli_evertale"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_asli_evertale"
   ikan_cangkeman:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Cangkeman'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Cangkeman'
     permission: "fahfish.fish.ikan_cangkeman"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_cangkeman"
   ikan_cheetah:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Cheetah'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Cheetah'
     permission: "fahfish.fish.ikan_cheetah"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_cheetah"
   ikan_ht1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan HT1'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan HT1'
     permission: "fahfish.fish.ikan_ht1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_ht1"
   ikan_ijo_stabilo:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Ijo Stabilo'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Ijo Stabilo'
     permission: "fahfish.fish.ikan_ijo_stabilo"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_ijo_stabilo"
   ikan_kerapu_medan:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Kerapu Medan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Kerapu Medan'
     permission: "fahfish.fish.ikan_kerapu_medan"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_kerapu_medan"
   ikan_kinyis_kinyis:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Kinyis Kinyis'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Kinyis Kinyis'
     permission: "fahfish.fish.ikan_kinyis_kinyis"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_kinyis_kinyis"
   ikan_koltong:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Koltong'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Koltong'
     permission: "fahfish.fish.ikan_koltong"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_koltong"
   ikan_kukuruyuk:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Kukuruyuk'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Kukuruyuk'
     permission: "fahfish.fish.ikan_kukuruyuk"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_kukuruyuk"
   ikan_kumis_tipis:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Kumis Tipis'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Kumis Tipis'
     permission: "fahfish.fish.ikan_kumis_tipis"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_kumis_tipis"
   ikan_serem:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Serem'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Serem'
     permission: "fahfish.fish.ikan_serem"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_serem"
   ikan_syahrini:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Syahrini'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Syahrini'
     permission: "fahfish.fish.ikan_syahrini"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_syahrini"
   ikan_warden_sachet:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Warden Sachet'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Warden Sachet'
     permission: "fahfish.fish.ikan_warden_sachet"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/ikan_warden_sachet"
   jellofih:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Jellofih'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Jellofih'
     permission: "fahfish.fish.jellofih"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/jellofih"
   jellofih_coquette:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Jellofih Coquette'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Jellofih Coquette'
     permission: "fahfish.fish.jellofih_coquette"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/jellofih_coquette"
   jellofih_lanang:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Jellofih Lanang'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Jellofih Lanang'
     permission: "fahfish.fish.jellofih_lanang"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/jellofih_lanang"
   kemucing_fish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Kemucing Fish'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Kemucing Fish'
     permission: "fahfish.fish.kemucing_fish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/kemucing_fish"
   kepiting:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Kepiting'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Kepiting'
     permission: "fahfish.fish.kepiting"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/kepiting"
   koi_pesugihan:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Koi Pesugihan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Koi Pesugihan'
     permission: "fahfish.fish.koi_pesugihan"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/koi_pesugihan"
   lele_supernatural:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Lele Supernatural'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Lele Supernatural'
     permission: "fahfish.fish.lele_supernatural"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/lele_supernatural"
   lionfih:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Lionfih'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Lionfih'
     permission: "fahfish.fish.lionfih"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/lionfih"
   lobsta:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Lobsta'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Lobsta'
     permission: "fahfish.fish.lobsta"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/lobsta"
   pickaxe_iron:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Pickaxe Iron'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Pickaxe Iron'
     permission: "fahfish.fish.pickaxe_iron"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/pickaxe_iron"
   plengerfish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Plengerfish'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Plengerfish'
     permission: "fahfish.fish.plengerfish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/plengerfish"
   sepupu_jellofih:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Sepupu Jellofih'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Sepupu Jellofih'
     permission: "fahfish.fish.sepupu_jellofih"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/sepupu_jellofih"
   telonfish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Telonfish'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Telonfish'
     permission: "fahfish.fish.telonfish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/telonfish"
   watamelong_fih:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Watamelong Fih'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Watamelong Fih'
     permission: "fahfish.fish.watamelong_fih"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/watamelong_fih"
   fahfish_arapaima:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Arapaima Arogan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Arapaima Arogan'
     permission: "fahfish.fish.fahfish_arapaima"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_arapaima"
   fahfish_coelacanth_fish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Selakan Jadul'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Selakan Jadul'
     permission: "fahfish.fish.fahfish_coelacanth_fish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_coelacanth_fish"
   fahfish_hammerhead_shark_v1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Hiu Martil'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Hiu Martil'
     permission: "fahfish.fish.fahfish_hammerhead_shark_v1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_hammerhead_shark_v1"
   fahfish_hammerhead_shark_v2:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Hiu Godam'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Hiu Godam'
     permission: "fahfish.fish.fahfish_hammerhead_shark_v2"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_hammerhead_shark_v2"
   fahfish_manta:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Pari Mantan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Pari Mantan'
     permission: "fahfish.fish.fahfish_manta"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_manta"
   fahfish_nether_eel_v1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Belut Neraka'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Belut Neraka'
     permission: "fahfish.fish.fahfish_nether_eel_v1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_nether_eel_v1"
   fahfish_nether_eel_v2:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Belut Kepanasan'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Belut Kepanasan'
     permission: "fahfish.fish.fahfish_nether_eel_v2"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_nether_eel_v2"
   fahfish_rockspine_v1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Duri Batako'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Duri Batako'
     permission: "fahfish.fish.fahfish_rockspine_v1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_rockspine_v1"
   fahfish_rockspine_v2:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Duri Cadas'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Duri Cadas'
     permission: "fahfish.fish.fahfish_rockspine_v2"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_rockspine_v2"
   fahfish_rockspine_v3:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Duri Kerikil'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Duri Kerikil'
     permission: "fahfish.fish.fahfish_rockspine_v3"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_rockspine_v3"
   fahfish_rockspine_v4:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Duri Bandel'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Duri Bandel'
     permission: "fahfish.fish.fahfish_rockspine_v4"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_rockspine_v4"
   fahfish_rockspine_v5:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Duri Ngeyel'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Duri Ngeyel'
     permission: "fahfish.fish.fahfish_rockspine_v5"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_rockspine_v5"
   fahfish_sailfish_v1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Layar Tancap'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Layar Tancap'
     permission: "fahfish.fish.fahfish_sailfish_v1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_sailfish_v1"
   fahfish_sailfish_v2:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Layar Kaca'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Layar Kaca'
     permission: "fahfish.fish.fahfish_sailfish_v2"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_sailfish_v2"
   fahfish_shadeel:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Belut Gaib'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Belut Gaib'
     permission: "fahfish.fish.fahfish_shadeel"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_shadeel"
   fahfish_shark:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Hiu Ngegas'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Hiu Ngegas'
     permission: "fahfish.fish.fahfish_shark"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_shark"
   fahfish_voidfish:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Ikan Hampa'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Ikan Hampa'
     permission: "fahfish.fish.fahfish_voidfish"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_voidfish"
   fahfish_zebra_turkeyfish_v1:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Zebra Cross'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Zebra Cross'
     permission: "fahfish.fish.fahfish_zebra_turkeyfish_v1"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_zebra_turkeyfish_v1"
   fahfish_zebra_turkeyfish_v2:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Zebra Kalkun'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Zebra Kalkun'
     permission: "fahfish.fish.fahfish_zebra_turkeyfish_v2"
     resource:
       material: "SALMON"
       model_path: "fahfish:item/fahfish_zebra_turkeyfish_v2"
   fahfish_zebra_turkeyfish_v3:
-    display_name: '<#55AAFF>[ᴍʏᴛʜɪᴄ] Zebra Belang'
+    display_name: '<b><gradient:#00B8FF:#FFFFFF>[ᴇᴘɪᴄ]</gradient></b> <#00B8FF>Zebra Belang'
     permission: "fahfish.fish.fahfish_zebra_turkeyfish_v3"
     resource:
       material: "SALMON"
