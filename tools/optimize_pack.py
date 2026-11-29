@@ -4,7 +4,7 @@ usage: py -I tools/optimize_pack.py <repo_dir> <out_zip> <cache_dir> [--repair-p
 
 - pack.mcmeta, pack.png, assets/, ia_overlay_*/ (same set as build-pack.ps1)
 - .json/.mcmeta: whitespace outside strings removed; parsed value must equal the original
-- .png: smallest of original / RGBA / RGB / LA / L / exact palette re-encodes; decoded RGBA pixels
+- .png: smaller of the original and an optimized 8-bit RGBA re-encode; decoded RGBA pixels
   must equal the original. ItemsAdder "protected" PNGs (broken CRC/adler) are copied untouched,
   unless --repair-protected is given (then they are rebuilt as normal PNGs: ~90 KB smaller, but easy to rip)
 - everything else copied byte for byte
@@ -114,29 +114,8 @@ def optimize_png(data):
     if valid:
         cands.append(data)
     cands.append(encode(rgba))
-    alpha = rgba.getchannel('A')
-    opaque = alpha.getextrema() == (255, 255)
-    if opaque:
-        cands.append(encode(rgba.convert('RGB')))
-    colors = rgba.getcolors(256)
-    if colors is not None:
-        # exact palette: every RGBA colour kept, alpha via tRNS
-        pal_cols = [c for _, c in colors]
-        idx = {c: i for i, c in enumerate(pal_cols)}
-        p = Image.new('P', size)
-        p.putdata([idx[px] for px in (rgba.get_flattened_data() if hasattr(rgba, 'get_flattened_data') else rgba.getdata())])
-        flat = []
-        for c in pal_cols:
-            flat += c[:3]
-        p.putpalette(flat)
-        if not opaque:
-            p.info['transparency'] = bytes(c[3] for c in pal_cols)
-            cands.append(encode(p, transparency=bytes(c[3] for c in pal_cols)))
-        else:
-            cands.append(encode(p))
-    r, g, b, a = rgba.split()
-    if r.tobytes() == g.tobytes() == b.tobytes():
-        cands.append(encode(Image.merge('LA', (r, a))) if not opaque else encode(r))
+    # Only standard 8-bit RGBA re-encodes (or the original file): some readers (NativeImage formats,
+    # mods) handle palette / grayscale / RGB PNGs differently, so no other colour types are produced.
     best = None
     for c in sorted(cands, key=len):
         if not png_valid(c):
