@@ -219,7 +219,21 @@ The table below showcases all active server rank badges, their visual in-game te
 <td align="center"><b>Quince</b></td>
 <td align="center"><code></code></td>
 <td align="center"><code>\uE815</code></td>
-<td>Special Quince Rank (Latest)</td>
+<td>Special Quince Rank</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/minecraft/textures/ranks/oldman.png" width="130" style="image-rendering: pixelated;" alt="Oldman" /></td>
+<td align="center"><b>Oldman</b></td>
+<td align="center"><code></code></td>
+<td align="center"><code></code></td>
+<td>Special Oldman Rank</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/minecraft/textures/ranks/noir.png" width="130" style="image-rendering: pixelated;" alt="Noir" /></td>
+<td align="center"><b>Noir</b></td>
+<td align="center"><code></code></td>
+<td align="center"><code></code></td>
+<td>Special Noir Rank (Latest)</td>
 </tr>
   </tbody>
 </table>
