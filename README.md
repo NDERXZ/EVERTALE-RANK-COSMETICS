@@ -233,7 +233,14 @@ The table below showcases all active server rank badges, their visual in-game te
 <td align="center"><b>Noir</b></td>
 <td align="center"><code></code></td>
 <td align="center"><code></code></td>
-<td>Special Noir Rank (Latest)</td>
+<td>Special Noir Rank</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/minecraft/textures/ranks/blueblood.png" width="130" style="image-rendering: pixelated;" alt="Blueblood" /></td>
+<td align="center"><b>Blueblood</b></td>
+<td align="center"><code></code></td>
+<td align="center"><code>\uE818</code></td>
+<td>Special Blueblood Rank (Latest)</td>
 </tr>
   </tbody>
 </table>

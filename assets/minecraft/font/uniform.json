@@ -964,6 +964,15 @@
       ]
     },
     {
+      "type": "bitmap",
+      "file": "minecraft:ranks/blueblood.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue818"
+      ]
+    },
+    {
       "file": "custom_esc:top_logo.png",
       "chars": [
         "\ue038"
