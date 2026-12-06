@@ -240,7 +240,14 @@ The table below showcases all active server rank badges, their visual in-game te
 <td align="center"><b>Blueblood</b></td>
 <td align="center"><code></code></td>
 <td align="center"><code>\uE818</code></td>
-<td>Special Blueblood Rank (Latest)</td>
+<td>Special Blueblood Rank</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/minecraft/textures/ranks/quantum.png" width="130" style="image-rendering: pixelated;" alt="Quantum" /></td>
+<td align="center"><b>Quantum</b></td>
+<td align="center"><code></code></td>
+<td align="center"><code>\uE819</code></td>
+<td>Special Quantum Rank (Latest)</td>
 </tr>
   </tbody>
 </table>

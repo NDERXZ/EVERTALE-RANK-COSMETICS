@@ -973,6 +973,15 @@
       ]
     },
     {
+      "type": "bitmap",
+      "file": "minecraft:ranks/quantum.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue819"
+      ]
+    },
+    {
       "file": "custom_esc:top_logo.png",
       "chars": [
         "\ue038"
